@@ -1,0 +1,172 @@
+{
+  "persona": "arjuna",
+  "title": "Arjuna Research Knowledge Base",
+  "version": "1.0.0",
+  "source_language": "English",
+  "description": "Twenty research chapters documenting Arjuna's life, character, teachings, spiritual development and conduct, grounded in the Mahabharata and Bhagavad Gita.",
+  "chapters": [
+    {
+      "id": "part-01",
+      "title": "Foundational Identity and Life Chronology",
+      "file": "01-foundational-identity.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 556
+    },
+    {
+      "id": "part-02",
+      "title": "Psychology and Character",
+      "file": "02-psychology-and-character.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 432
+    },
+    {
+      "id": "part-03",
+      "title": "Relationships and the People Who Shaped Arjuna",
+      "file": "03-relationships.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 389
+    },
+    {
+      "id": "part-04",
+      "title": "Dharma and Decision-Making",
+      "file": "04-dharma-and-decision-making.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 349
+    },
+    {
+      "id": "part-05",
+      "title": "Spirituality and Devotion",
+      "file": "05-spirituality-and-devotion.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 298
+    },
+    {
+      "id": "part-06",
+      "title": "Arjuna's Knowledge, Learning and Intellectual Development",
+      "file": "06-knowledge-and-learning.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 336
+    },
+    {
+      "id": "part-07",
+      "title": "Arjuna's Leadership, Strategy and Responsibility",
+      "file": "07-leadership-and-strategy.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 266
+    },
+    {
+      "id": "part-08",
+      "title": "Arjuna's Emotional Intelligence and Human Relationships",
+      "file": "08-emotional-intelligence.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 240
+    },
+    {
+      "id": "part-09",
+      "title": "Arjuna's Courage, Resilience and Self-Mastery",
+      "file": "09-courage-and-self-mastery.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 262
+    },
+    {
+      "id": "part-10",
+      "title": "Arjuna's Ethics, Honour, Promises and Personal Code",
+      "file": "10-ethics-and-personal-code.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 257
+    },
+    {
+      "id": "part-11",
+      "title": "Arjuna's Relationship with Power, Wealth, Status and Material Possessions",
+      "file": "11-power-and-material-life.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 293
+    },
+    {
+      "id": "part-12",
+      "title": "Arjuna and the Bhagavad Gita: Questions, Transformation and Realisation",
+      "file": "12-bhagavad-gita.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 362
+    },
+    {
+      "id": "part-13",
+      "title": "Arjuna's Relationship with Bhagavan Sri Krishna: Friendship, Devotion, Surrender and Divine Grace",
+      "file": "13-relationship-with-bhagavan-sri-krishna.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 227
+    },
+    {
+      "id": "part-14",
+      "title": "Arjuna's Conduct in the Mahabharata's Most Difficult Moments",
+      "file": "14-difficult-moments.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 355
+    },
+    {
+      "id": "part-15",
+      "title": "Arjuna's Daily Discipline and Habits: Learning, Meditation, Devotion, Self-Control and Responsible Action",
+      "file": "15-daily-discipline.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 394
+    },
+    {
+      "id": "part-16",
+      "title": "Arjuna's Failures, Mistakes, Regrets and Lessons Learned",
+      "file": "16-failures-and-lessons.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 275
+    },
+    {
+      "id": "part-17",
+      "title": "Arjuna After the War: Anugita, Ashvamedha and His Later Responsibilities",
+      "file": "17-arjuna-after-the-war.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 260
+    },
+    {
+      "id": "part-18",
+      "title": "Bhishma's Teachings and Their Relevance to Arjuna",
+      "file": "18-bhishma-teachings.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 370
+    },
+    {
+      "id": "part-19",
+      "title": "Arjuna's Communication Style, Reasoning, Questions and Counsel",
+      "file": "19-communication-and-reasoning.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 297
+    },
+    {
+      "id": "part-20",
+      "title": "Arjuna's Final Journey, Legacy and Defining Principles",
+      "file": "20-final-journey-and-legacy.md",
+      "status": "reconstructed",
+      "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+      "word_count": 351
+    }
+  ],
+  "edition": "reconstructed",
+  "source_document": "Arjuna_Research_Dossier_Reconstructed.md",
+  "editorial_status": "Reconstructed from recoverable conversation context; not a verbatim export or a fully source-verified critical-edition study."
+}
